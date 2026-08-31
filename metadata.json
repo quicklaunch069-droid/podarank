@@ -1,0 +1,6 @@
+{
+  "name": "Podar World School Ankleshwar",
+  "description": "Official interactive website for Podar World School Ankleshwar (CBSE Affiliation No. 430377). Explore admissions, curriculum, virtual campus tour, fee calculator, transport routes, and AI school counselor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
